@@ -76,13 +76,26 @@ public class KleinbergSmallWorld<N, E> {
       return this;
     }
 
-    /** Specifies the random seed. No default value specified. */
+    /**
+     * Specifies the random seed. No default value specified.
+     *
+     * @throws UnsupportedOperationException if the generator given to {@link #random(Random)} does
+     *     not support {@link Random#setSeed(long)}
+     */
     public Builder<N, E> randomSeed(long seed) {
       this.random.setSeed(seed);
       return this;
     }
 
-    /** Specifies the random number generator to use. Defaults to {@code new Random()}. */
+    /**
+     * Specifies the random number generator to use. Defaults to {@code new Random()}.
+     *
+     * <p>{@code random} must support {@link Random#setSeed(long)}; otherwise this method throws
+     * {@link UnsupportedOperationException}.
+     *
+     * @throws UnsupportedOperationException if {@code random} does not support {@link
+     *     Random#setSeed(long)}
+     */
     public Builder<N, E> random(Random random) {
       this.random = Preconditions.checkNotNull(random);
       if (!seed.isPresent()) {
