@@ -74,7 +74,6 @@
     <cobertura.plugin.version>2.7</cobertura.plugin.version> <!-- abandoned -->
     <compiler.plugin.version>3.16.0</compiler.plugin.version>
     <gpg.plugin.version>1.6</gpg.plugin.version>
-<!--    <jar.plugin.version>2.6</jar.plugin.version> --> 
     <javadoc.plugin.version>2.10.4</javadoc.plugin.version>
     <jxr.plugin.version>2.5</jxr.plugin.version>
     <pmd.plugin.version>3.8</pmd.plugin.version>
@@ -150,12 +149,12 @@
           <artifactId>maven-compiler-plugin</artifactId>
           <version>${compiler.plugin.version}</version>
           <configuration>
-            <source>${java.version}</source>
-            <target>${java.version}</target>
+            <release>${java.version}</release>
           </configuration>
         </plugin>
         <plugin>
           <artifactId>maven-surefire-plugin</artifactId>
+          <version>${surefire.plugin.version}</version>
           <configuration>
             <includes>
               <include>**/Test*.java</include>
