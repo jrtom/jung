@@ -58,7 +58,7 @@
     <module>jung-samples</module>
   </modules>
   <prerequisites>
-    <maven>3.1.1</maven>
+    <maven>3.10.3</maven>
   </prerequisites>
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -71,10 +71,10 @@
     <guava.version>33.6.0-jre</guava.version>
     <google-java-format.version>1.15.0</google-java-format.version>
 
-    <cobertura.plugin.version>2.7</cobertura.plugin.version>
+    <cobertura.plugin.version>2.7</cobertura.plugin.version> <!-- abandoned -->
     <compiler.plugin.version>3.5.1</compiler.plugin.version>
     <gpg.plugin.version>1.6</gpg.plugin.version>
-    <jar.plugin.version>2.6</jar.plugin.version>
+<!--    <jar.plugin.version>2.6</jar.plugin.version> --> 
     <javadoc.plugin.version>2.10.4</javadoc.plugin.version>
     <jxr.plugin.version>2.5</jxr.plugin.version>
     <pmd.plugin.version>3.8</pmd.plugin.version>
@@ -82,7 +82,8 @@
     <source.plugin.version>3.0.1</source.plugin.version>
     <spotless.plugin.version>2.29.0</spotless.plugin.version>
     <surefire.plugin.version>2.19.1</surefire.plugin.version>
-    <maven.jar.plugin.version>3.5.0</maven.jar.plugin.version>
+    <maven.jar.plugin.version>3.5.1</maven.jar.plugin.version>
+    <central.publishing.maven.plugin.version>0.12.0</central.publishing.maven.plugin.version>
   </properties>
   <developers>
     <developer>
@@ -111,7 +112,6 @@
       <name>Tom</name>
       <email>tomnelson@sf.net</email>
       <organization>ICCI</organization>
-      <organizationUrl>http://www.intergratedcc.com</organizationUrl>
       <timezone>-5</timezone>
       <roles>
         <role>Developer</role>
@@ -185,7 +185,7 @@
 			<plugin>
         <groupId>org.sonatype.central</groupId>
         <artifactId>central-publishing-maven-plugin</artifactId>
-        <version>0.9.0</version>
+        <version>${central.publishing.maven.plugin.version}</version>
         <extensions>true</extensions>
         <configuration>
           <publishingServerId>central</publishingServerId>
