@@ -208,8 +208,8 @@ public abstract class AbstractLayoutModel<N>
 
   /**
    * When a visualization is resized, it presumably wants to fix the locations of the nodes and
-   * possibly to reinitialize its data. The current method calls <tt>initializeLocations</tt>
-   * followed by <tt>initialize_local</tt>.
+   * possibly to reinitialize its data. The current method calls {@code initializeLocations}
+   * followed by {@code initialize_local}.
    */
   public void setSize(int width, int height) {
     if (width == 0 || height == 0) {
