@@ -74,7 +74,6 @@ public class RandomLocationTransformer<N> implements Function<N, Point> {
   /**
    * Creates an instance with the specified dimension and random seed.
    *
-   * @param
    * @param seed the seed for the internal random number generator
    */
   public RandomLocationTransformer(Origin origin, double width, double height, long seed) {

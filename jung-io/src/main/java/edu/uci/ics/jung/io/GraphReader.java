@@ -17,8 +17,8 @@ import com.google.common.graph.MutableNetwork;
  *
  * @author Nathan Mittler - nathan.mittler@gmail.com
  * @param <G> the graph type
- * @param <N> the node type the node type
- * @param <N> the edge type the edge type
+ * @param <N> the node type
+ * @param <E> the edge type
  */
 public interface GraphReader<G extends MutableNetwork<N, E>, N, E> {
 

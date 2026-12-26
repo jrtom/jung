@@ -31,7 +31,7 @@ import java.util.function.Function;
  *
  * @author Tom Nelson
  * @param <N> the node type
- * @param <N> the edge type
+ * @param <E> the edge type
  */
 public class NodeLabelAsShapeRenderer<N, E>
     implements Renderer.NodeLabel<N, E>, Function<N, Shape> {

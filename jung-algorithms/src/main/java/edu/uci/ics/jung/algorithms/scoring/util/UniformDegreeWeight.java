@@ -17,6 +17,7 @@ import java.util.function.Function;
  * <ul>
  *   <li>for undirected edges, returns 1/degree(v) (where 'v' is the node in the VEPair)
  *   <li>for directed edges, returns 1/outdegree(source(e)) (where 'e' is the edge in the VEPair)
+ * </ul>
  */
 public class UniformDegreeWeight<N, E> implements Function<VEPair<N, E>, Double> {
   private Network<N, E> graph;
