@@ -14,10 +14,9 @@ package edu.uci.ics.jung.graph;
 import com.google.common.graph.MutableGraph;
 
 /**
- * A subtype of CTree<N> that permits
+ * A subtype of CTree<N> that permits mutations (adding and removal of nodes and edges).
  *
- * @author joshua
- * @param <N>
+ * @param <N> the graph node type
  */
 public interface MutableCTree<N> extends CTree<N>, MutableGraph<N> {
 

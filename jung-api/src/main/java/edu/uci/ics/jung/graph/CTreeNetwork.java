@@ -4,7 +4,7 @@ import com.google.common.graph.Network;
 import java.util.Optional;
 
 /**
- * A subtype of Network<N, E> that is a directed rooted tree.
+ * A subtype of Network<N,E> that is a directed rooted tree.
  *
  * @author Joshua O'Madadhain
  * @param <N> the node type
