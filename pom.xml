@@ -21,7 +21,7 @@
     <developerConnection>scm:git:git://github.com/jrtom/jung.git</developerConnection>
   </scm>
   <description>
-    JUNG the Java Universal Network/Graph Framework--is a software
+    JUNG (the Java Universal Network/Graph Framework) is a software
     library that provides a common and extensible language for the
     modeling, analysis, and visualization of data that can be
     represented as a graph or network. It is written in Java, which
@@ -70,14 +70,15 @@
     <truth.version>1.4.2</truth.version>
     <guava.version>33.6.0-jre</guava.version>
     <google-java-format.version>1.15.0</google-java-format.version>
-
-    <cobertura.plugin.version>2.7</cobertura.plugin.version> <!-- abandoned -->
+    <jacoco.plugin.version>0.8.16</jacoco.plugin.version>
     <compiler.plugin.version>3.16.0</compiler.plugin.version>
     <gpg.plugin.version>1.6</gpg.plugin.version>
-    <javadoc.plugin.version>2.10.4</javadoc.plugin.version>
-    <jxr.plugin.version>2.5</jxr.plugin.version>
+    <javadoc.plugin.version>3.12.0</javadoc.plugin.version>
+    <jxr.plugin.version>3.6.0</jxr.plugin.version>
     <pmd.plugin.version>3.8</pmd.plugin.version>
+    <project-info-reports.plugin.version>3.9.0</project-info-reports.plugin.version>
     <release.plugin.version>2.5.3</release.plugin.version>
+    <site.plugin.version>3.22.0</site.plugin.version>
     <source.plugin.version>3.4.0</source.plugin.version>
     <spotless.plugin.version>2.29.0</spotless.plugin.version>
     <surefire.plugin.version>3.6.1</surefire.plugin.version>
@@ -174,6 +175,10 @@
           </configuration>
         </plugin>
         <plugin>
+          <artifactId>maven-site-plugin</artifactId>
+          <version>${site.plugin.version}</version>
+        </plugin>
+        <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-jar-plugin</artifactId>
           <version>${maven.jar.plugin.version}</version>
@@ -220,6 +225,9 @@
         <!-- generates aggregated javadoc for root project -->
         <artifactId>maven-javadoc-plugin</artifactId>
         <version>${javadoc.plugin.version}</version>
+        <configuration>
+          <doclint>all,-missing</doclint>
+        </configuration>
 <!--        <configuration>
           <aggregate>true</aggregate>
           <links>
@@ -232,10 +240,24 @@
         <version>${surefire.plugin.version}</version>
       </plugin>
       <plugin>
+        <groupId>org.jacoco</groupId>
+        <artifactId>jacoco-maven-plugin</artifactId>
+        <version>${jacoco.plugin.version}</version>
+        <reportSets>
+          <reportSet>
+            <reports><report>report</report></reports>
+          </reportSet>
+        </reportSets>
+      </plugin>
+      <plugin>
+        <artifactId>maven-project-info-reports-plugin</artifactId>
+        <version>${project-info-reports.plugin.version}</version>
+      </plugin>
+<!--      <plugin>
         <groupId>org.codehaus.mojo</groupId>
         <artifactId>cobertura-maven-plugin</artifactId>
         <version>${cobertura.plugin.version}</version>
-      </plugin>
+      </plugin> -->
       <plugin>
         <artifactId>maven-pmd-plugin</artifactId>
         <version>${pmd.plugin.version}</version>
@@ -294,6 +316,19 @@
                 <phase>verify</phase>
                 <goals>
                   <goal>sign</goal>
+                </goals>
+              </execution>
+            </executions>
+          </plugin>
+          <plugin>
+            <groupId>org.jacoco</groupId>
+            <artifactId>jacoco-maven-plugin></artifactId>
+            <version>${jacoco.plugin.version}</version>
+            <executions>
+              <execution>
+                <id>prepare-agent</id>
+                <goals>
+                  <goal>prepare-agent</goal>
                 </goals>
               </execution>
             </executions>
