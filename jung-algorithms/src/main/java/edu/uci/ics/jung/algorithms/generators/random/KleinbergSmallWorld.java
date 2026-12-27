@@ -33,7 +33,7 @@ import java.util.function.Supplier;
  *   KleinbergSmallWorldGenerator<N, E> generator =
  *       KleinbergSmallWorldGenerator.builder().connectionCount(3).build();
  *   generator.addSmallWorldConnections(network, latticeGenerator.distance(network.asGraph()), edgeSupplier);
- * </pre>
+ * }</pre>
  *
  * The underlying model is an mxn (optionally toroidal) lattice. Each node u
  * has four local connections, one to each of its neighbors, and

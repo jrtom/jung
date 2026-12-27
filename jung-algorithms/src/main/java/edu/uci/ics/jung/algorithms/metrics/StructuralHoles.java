@@ -45,7 +45,7 @@ public class StructuralHoles<N> {
 
   /**
    * @param graph the graph for which the metrics are to be calculated
-   * @param nev the edge weights
+   * @param edgeWeights the edge weights
    * @deprecated use {@code Metrics.structuralHoles(graph, edgeWeights)}
    */
   public StructuralHoles(Graph<N> graph, BiFunction<N, N, ? extends Number> edgeWeights) {

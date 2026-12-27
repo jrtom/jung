@@ -31,7 +31,7 @@ import java.util.function.Supplier;
  * <p>This algorithm uses heuristic breadth-first search to try and find the maximum-sized set of
  * node-disjoint paths between two nodes. As such, it is not guaranteed to give exact answers.
  *
- * <p>
+ * 
  *
  * @author Scott White
  * @see "Algorithms for Estimating Relative Importance in Graphs by Scott White and Padhraic Smyth,

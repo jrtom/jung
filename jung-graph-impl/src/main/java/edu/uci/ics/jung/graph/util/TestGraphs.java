@@ -176,7 +176,7 @@ public class TestGraphs {
   /**
    * Returns a bigger test graph with a clique, several components, and other parts.
    *
-   * @return a demonstration graph of type <tt>UndirectedSparseMultiNetwork</tt> with 28 nodes.
+   * @return a demonstration graph of type {@code UndirectedSparseMultiNetwork} with 28 nodes.
    */
   public static Network<String, Number> getDemoGraph() {
     MutableNetwork<String, Number> g =

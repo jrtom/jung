@@ -15,6 +15,7 @@ import static com.google.common.base.Preconditions.checkArgument;
 import static com.google.common.base.Preconditions.checkNotNull;
 
 import com.google.common.graph.ElementOrder;
+import com.google.common.graph.Graph;
 import com.google.common.graph.MutableNetwork;
 import com.google.common.graph.NetworkBuilder;
 import java.util.Optional;
@@ -61,14 +62,14 @@ public class TreeNetworkBuilder<N, E> {
     return this;
   }
 
-  /** Specifies the order of iteration for the elements of {@link Graph#nodes()}. */
+  /** Specifies the order of iteration for the elements of {@link Graph#nodes}. */
   public <N1 extends N> TreeNetworkBuilder<N1, E> nodeOrder(ElementOrder<N1> nodeOrder) {
     TreeNetworkBuilder<N1, E> newBuilder = cast();
     newBuilder.nodeOrder = checkNotNull(nodeOrder);
     return newBuilder;
   }
 
-  /** Specifies the order of iteration for the elements of {@link Graph#nodes()}. */
+  /** Specifies the order of iteration for the elements of {@link Graph#nodes}. */
   public <E1 extends E> TreeNetworkBuilder<N, E1> edgeOrder(ElementOrder<E1> edgeOrder) {
     TreeNetworkBuilder<N, E1> newBuilder = cast();
     newBuilder.edgeOrder = checkNotNull(edgeOrder);

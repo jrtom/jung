@@ -38,8 +38,8 @@ import javax.xml.stream.events.XMLEvent;
  *
  * @author Nathan Mittler - nathan.mittler@gmail.com
  * @param <G> The graph type to be read from the GraphML file
- * @param <N> the node type The node type used by the graph
- * @param <N> the edge type The edge type used by the graph
+ * @param <N> the node type used by the graph
+ * @param <E> the edge type used by the graph
  * @see "http://graphml.graphdrawing.org/specification.html"
  */
 // TODO: do we actually need the G type, or can we just have it be "Network"?
