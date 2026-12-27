@@ -45,7 +45,8 @@ public class RandomLocationTransformer<N> implements Function<N, Point> {
    * Creates an instance with the specified layoutSize which uses the current time as the random
    * seed.
    *
-   * @param width, height the layoutSize of the layout area
+   * @param width the width of the layout area
+   * @param height the height of the layout area
    */
   public RandomLocationTransformer(double width, double height) {
     this(NE, width, height, new Date().getTime());
@@ -55,7 +56,8 @@ public class RandomLocationTransformer<N> implements Function<N, Point> {
    * Creates an instance with the specified layoutSize which uses the current time as the random
    * seed.
    *
-   * @param width, height the layoutSize of the layout area
+   * @param width the width of the layout area
+   * @param height the height of the layout area
    */
   public RandomLocationTransformer(Origin origin, double width, double height) {
     this(origin, width, height, new Date().getTime());
@@ -64,7 +66,8 @@ public class RandomLocationTransformer<N> implements Function<N, Point> {
   /**
    * Creates an instance with the specified dimension and random seed.
    *
-   * @param
+   * @param width the width of the layout area
+   * @param height the height of the layout area
    * @param seed the seed for the internal random number generator
    */
   public RandomLocationTransformer(double width, double height, long seed) {
@@ -74,6 +77,9 @@ public class RandomLocationTransformer<N> implements Function<N, Point> {
   /**
    * Creates an instance with the specified dimension and random seed.
    *
+   * @param origin determines how random locations are generated
+   * @param width the width of the layout area
+   * @param height the height of the layout area
    * @param seed the seed for the internal random number generator
    */
   public RandomLocationTransformer(Origin origin, double width, double height, long seed) {

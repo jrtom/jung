@@ -13,7 +13,7 @@ package edu.uci.ics.jung.graph;
 
 import com.google.common.graph.Graph;
 
-/** A subtype of Graph<N> that is a directed rooted tree.
+/** A subtype of {@link Graph} that is a directed rooted tree.
  *
  * @param <N> the graph node type
  */
